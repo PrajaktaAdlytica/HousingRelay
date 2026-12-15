@@ -59,7 +59,6 @@ export function Team({ standalone = false }) {
             <a href="/team/">View the Team page <span aria-hidden="true">↗</span></a>
           </p>
         )}
-        <p className="portfolio-team-note">Fictional team profiles with generated portraits.</p>
       </div>
     </section>
   );
